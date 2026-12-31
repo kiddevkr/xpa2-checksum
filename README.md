@@ -1,4 +1,4 @@
-# XPA2 checksum, solved
+# XPA2 checksum, partly solved
 
 <p align="center">
   <a href="https://github.com/kiddevkr/xpa2-checksum/actions/workflows/tests.yml"><img src="https://github.com/kiddevkr/xpa2-checksum/actions/workflows/tests.yml/badge.svg" alt="tests"></a>
