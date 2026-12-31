@@ -32,6 +32,15 @@ sum     3030 + 3030 + 3000 = 9060
 15 bits 1060 (hex) = 10140 (octal)   ->   00001 00000 10140
 ```
 
+With two groups you can also see the byte order and the carry. The first digit of each pair is the high byte:
+
+```
+body    12345 67890
+words   3132 + 3334 + 3536 + 3738 + 3930 = 10A04
+carry   0A04 + 1 = 0A05
+15 bits 0A05 (hex) = 05005 (octal)
+```
+
 That is also why the last group never contains an 8 or a 9.
 
 [한국어 설명](README.ko.md)

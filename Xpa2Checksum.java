@@ -32,6 +32,7 @@ public class Xpa2Checksum {
 			+ "77944 32904 43982 06458 29868 72314 32227 26447";
 		if (!messageOk(message)) throw new AssertionError("message");
 		if (!messageOk("02500 00001 00000 10140")) throw new AssertionError("empty message"); // issue 343
+		if (!checksum("1234567890").equals("05005")) throw new AssertionError("carry");
 		if (messageOk(message.replace("34046", "34047"))) throw new AssertionError("bad message accepted");
 		System.out.println("published messages match");
 	}

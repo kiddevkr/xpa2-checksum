@@ -30,5 +30,6 @@ if __name__ == "__main__":
                "77944 32904 43982 06458 29868 72314 32227 26447").split()
     assert message_ok(message)
     assert message_ok("02500 00001 00000 10140".split())   # empty message, issue 343
+    assert checksum(["12345", "67890"]) == "05005"
     assert not message_ok(message[:5] + ["34047"] + message[6:])
     print("published messages match")
